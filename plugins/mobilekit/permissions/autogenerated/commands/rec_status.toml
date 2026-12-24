@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-rec-status"
+description = "Enables the rec_status command without any pre-configured scope."
+commands.allow = ["rec_status"]
+
+[[permission]]
+identifier = "deny-rec-status"
+description = "Denies the rec_status command without any pre-configured scope."
+commands.deny = ["rec_status"]

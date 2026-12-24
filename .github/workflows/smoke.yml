@@ -1,0 +1,63 @@
+name: Emulator smoke test
+
+# Runs the debug app on an Android emulator: recording with a test tone, the notification,
+# playback, trimming, skip silence and rescuing a recording cut short.
+# Results (screenshots, sample files, logs) go to the `smoke` branch.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Use the runner's Android NDK
+        run: echo "NDK_HOME=$ANDROID_NDK_LATEST_HOME" >> "$GITHUB_ENV"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-linux-android
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+          key: emulator
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: pip install websocket-client
+      - name: Build APK for the emulator (x86_64, debug)
+        run: npm run tauri android build -- --debug --apk --target x86_64
+      - run: cp "$(find src-tauri/gen/android/app/build/outputs/apk -name '*.apk' | head -1)" app-x86_64.apk
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          cores: 3
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim
+          script: bash scripts/smoke/smoke.sh app-x86_64.apk smoke-out
+      - name: Publish results to the smoke branch
+        if: always()
+        run: |
+          mkdir /tmp/r && cp -r smoke-out/. /tmp/r/ 2>/dev/null || true
+          cd /tmp/r && rm -f ui.xml
+          git init -q -b smoke && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add -A && git commit -qm "Smoke test ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" smoke

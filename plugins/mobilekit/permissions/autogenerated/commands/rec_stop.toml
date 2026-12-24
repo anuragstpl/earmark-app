@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-rec-stop"
+description = "Enables the rec_stop command without any pre-configured scope."
+commands.allow = ["rec_stop"]
+
+[[permission]]
+identifier = "deny-rec-stop"
+description = "Denies the rec_stop command without any pre-configured scope."
+commands.deny = ["rec_stop"]

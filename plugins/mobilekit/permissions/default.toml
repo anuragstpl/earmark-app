@@ -1,0 +1,25 @@
+[default]
+description = "Everything the app's screens need from the native side"
+permissions = [
+  "allow-show-banner",
+  "allow-hide-banner",
+  "allow-get-layout",
+  "allow-set-system-bars",
+  "allow-keep-awake",
+  "allow-request-review",
+  "allow-device-info",
+  "allow-share-files",
+  "allow-open-settings",
+  "allow-register-listener",
+  "allow-remove-listener",
+  "allow-check-permissions",
+  "allow-request-permissions",
+  "allow-rec-start",
+  "allow-rec-pause",
+  "allow-rec-resume",
+  "allow-rec-bookmark",
+  "allow-rec-label",
+  "allow-rec-stop",
+  "allow-rec-status",
+  "allow-trim",
+]

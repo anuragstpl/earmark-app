@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "What the app's single window may call",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "mobilekit:default"
+  ]
+}

@@ -1,0 +1,17 @@
+[package]
+name = "tauri-plugin-mobilekit"
+version = "0.1.0"
+authors = ["Anurag"]
+description = "Native bits for Earmark: AdMob bottom banner, safe-area insets, system bar style, share sheet"
+edition = "2021"
+rust-version = "1.80"
+links = "tauri-plugin-mobilekit"
+license = "MIT"
+
+[dependencies]
+tauri = { version = "2.13.1" }
+serde = "1.0"
+thiserror = "2"
+
+[build-dependencies]
+tauri-plugin = { version = "2.8.1", features = ["build"] }

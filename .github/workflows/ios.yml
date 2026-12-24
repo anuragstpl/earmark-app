@@ -1,0 +1,43 @@
+name: iOS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  simulator:
+    name: Build for the iOS simulator
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: brew install xcodegen
+      - run: npm ci
+
+      - name: Generate the Xcode project (with Google's ads SDK)
+        run: |
+          npm run tauri ios init -- --ci
+          ruby scripts/ios-add-admob.rb
+          cd src-tauri/gen/apple && xcodegen generate
+
+      - name: Build (simulator, no signing needed)
+        run: npm run tauri ios build -- --debug --target aarch64-sim --ci

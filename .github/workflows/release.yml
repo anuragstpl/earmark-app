@@ -1,0 +1,61 @@
+name: Release build
+
+# Builds the Play Store bundle (unsigned). Signing happens outside CI with the
+# upload key, so the key never sits in GitHub. The unsigned bundle is published on
+# the `release-artifacts` branch for the signing step to pick up.
+on:
+  workflow_dispatch:
+  push:
+    branches: [release]
+
+permissions:
+  contents: write
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Use the runner's Android NDK
+        run: echo "NDK_HOME=$ANDROID_NDK_LATEST_HOME" >> "$GITHUB_ENV"
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+          key: release
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Engine tests
+        run: cargo test --release --manifest-path crates/earmark-core/Cargo.toml
+
+      - name: Build the app bundle (arm64, armv7, x86_64)
+        run: npm run tauri android build -- --aab --target aarch64 --target armv7 --target x86_64
+
+      - name: Publish the unsigned bundle on the release-artifacts branch
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          AAB=$(find src-tauri/gen/android/app/build/outputs/bundle -name '*.aab' | head -1)
+          mkdir /tmp/out && cp "$AAB" "/tmp/out/earmark-$VERSION-unsigned.aab"
+          cd /tmp/out
+          git init -q -b release-artifacts
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add . && git commit -qm "Unsigned bundle $VERSION from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" release-artifacts
