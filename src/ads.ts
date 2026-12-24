@@ -10,7 +10,7 @@ const TEST = {
 };
 
 const LIVE = {
-  android: "__ANDROID_UNIT__",
+  android: "ca-app-pub-8720815874378650/7912685857",
   // No iOS AdMob app yet: iOS builds show Google's test banner until one is set up.
   ios: "ca-app-pub-3940256099942544/2435281174",
 };
