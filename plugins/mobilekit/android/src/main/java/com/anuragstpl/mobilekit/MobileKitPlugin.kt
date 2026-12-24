@@ -44,6 +44,7 @@ class RecStartArgs {
     var skipSilence: Boolean = false
     var silenceLevel: Int = 12
     var testTone: Boolean = false
+    var testVoice: Boolean = false
 }
 
 @InvokeArg
@@ -337,7 +338,7 @@ class MobileKitPlugin(private val activity: Activity) : Plugin(activity) {
         Thread {
             val err = Recorder.start(
                 activity.applicationContext,
-                RecConfig(a.dir, a.id, a.name, a.startedAt, a.quality, a.skipSilence, a.silenceLevel, a.testTone)
+                RecConfig(a.dir, a.id, a.name, a.startedAt, a.quality, a.skipSilence, a.silenceLevel, a.testTone, a.testVoice)
             )
             if (err != null) {
                 invoke.reject(err)

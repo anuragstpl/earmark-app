@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Store screenshots (1080x1920): recording with bookmarks (a speech-like test sound, since
+# the emulator's microphone is silent), the notification, recordings and the player, search
+# and settings. The longer recordings in the list are sample entries (store_library.py) whose
+# audio is a copy of the one recorded here.
+PKG=com.anuragstpl.earmark
+source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/store-head.sh"
+store_setup
+W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
+js "(async()=>{$W const r=await __em.record({voice:true, skip:false, quality:'high'}); await w(26000); await __em.mark(); await w(45000); await __em.mark(); await w(50000); await __em.mark(); await w(20000); await __em.label(['Newton’s second law','Exam question','Worked example']); await w(8000); return r + ' | ' + __em.rec()})()"
+sshot 1-recording 0.5
+adb shell cmd statusbar expand-notifications; sleep 3
+sshot 4-notification 0.5
+adb shell cmd statusbar collapse; sleep 2
+js "(async()=>{$W await __em.stop(); await w(1000); document.getElementById('sv-name').value='Physics lecture'; document.querySelector('[data-pick=Lectures]').click(); document.getElementById('sv-done').click(); await w(800); return JSON.stringify(JSON.parse(__em.view()).recordings.map(r=>[r.id,r.name,r.durationMs]))})()"
+VIEWDIR=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).dir" | tr -d '"')
+REAL=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).recordings[0].file" | tr -d '"')
+echo "recordings in $VIEWDIR, real file $REAL"
+python3 "$HERE/store_library.py" "$HERE/emlib" > "$OUT/store-library.txt"
+for f in "$HERE"/emlib/*; do
+  n=$(basename "$f")
+  adb exec-in run-as "$PKG" sh -c "cat > '$VIEWDIR/$n.tmp' && mv '$VIEWDIR/$n.tmp' '$VIEWDIR/$n'" < "$f"
+done
+while read -r id cat; do
+  adb shell run-as "$PKG" cp "$VIEWDIR/$REAL" "$VIEWDIR/$id.m4a"
+done < "$OUT/store-library.txt"
+CATS=$(awk '{printf "[\"%s\",\"%s\"],", $1, ($2=="-"?"":$2)}' "$OUT/store-library.txt")
+js "(async()=>{$W await __em.reload(); const v=JSON.parse(__em.view()); for(const [id,cat] of [$CATS]){const r=v.recordings.find(x=>x.id===id); if(r) await __em.rename(id, r.name, cat);} await w(500); return JSON.stringify(JSON.parse(__em.view()).recordings.map(r=>[r.name,r.category,r.durationMs,r.bookmarks.length]))})()"
+js "(async()=>{$W __em.openLibrary(); await w(800); const v=JSON.parse(__em.view()); const i=v.recordings.findIndex(r=>r.name==='Biology lecture'); const o=await __em.open(i); await w(1500); await __em.seek(52000); return o})()"
+sshot 2-library 1
+js "(async()=>{$W __em.setTrim(160000, 2865000); await w(800); return document.getElementById('p-meta').innerText})()"
+sshot 3-trim 1
+js "(async()=>{$W __em.setTrim(0, 2916000); document.getElementById('p-close').click(); await w(600); const r=await __em.search('exam'); await w(500); return r})()"
+sshot 5-search 1
+js "(async()=>{$W await __em.search(''); __em.back(); await w(900); __em.settings(); await w(400); document.getElementById('set-skip').getAttribute('aria-checked')==='false' && document.getElementById('set-skip').click(); await w(800); return document.getElementById('sheet').innerText.slice(0,120)})()"
+sshot 6-settings 1
+finish

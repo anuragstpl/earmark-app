@@ -36,6 +36,8 @@ class RecConfig(
     val silenceLevel: Int,
     /** Debug builds only: mix a tone that comes and goes into the input, for tests. */
     val testTone: Boolean,
+    /** Debug builds only: mix a speech-like sound into the input, for store screenshots. */
+    val testVoice: Boolean = false,
 )
 
 /**
@@ -165,9 +167,11 @@ object Recorder {
         bytes = 0
         skipping = false
         lastResult = null
-        val tone = cfg.testTone && (context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        val debuggable = (context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        val tone = cfg.testTone && debuggable
+        val voice = cfg.testVoice && debuggable
         state = STATE_RECORDING
-        thread = Thread({ run(cfg, dir, rate, record, codec, muxer, tone) }, "earmark-recorder").apply {
+        thread = Thread({ run(cfg, dir, rate, record, codec, muxer, tone, voice) }, "earmark-recorder").apply {
             priority = Thread.MAX_PRIORITY
             start()
         }
@@ -241,7 +245,7 @@ object Recorder {
     private fun rateIndex(rate: Int) = intArrayOf(96000, 88200, 64000, 48000, 44100, 32000, 24000, 22050, 16000, 12000, 11025, 8000, 7350)
         .indexOf(rate).let { if (it < 0) 3 else it }
 
-    private fun run(cfg: RecConfig, dir: File, rate: Int, record: AudioRecord, codec: MediaCodec, muxer: MediaMuxer, tone: Boolean) {
+    private fun run(cfg: RecConfig, dir: File, rate: Int, record: AudioRecord, codec: MediaCodec, muxer: MediaMuxer, tone: Boolean, voice: Boolean) {
         val chunk = rate * CHUNK_MS / 1000
         val pcm = ShortArray(chunk)
         val bytesBuf = ByteArray(chunk * 2)
@@ -255,6 +259,12 @@ object Recorder {
         var quietMs = 0
         var chunks = 0L
         var toneSamples = 0L
+        val vrnd = java.util.Random(7)
+        var lp = 0.0
+        var hp = 0.0
+        var phraseLeft = 0L
+        var gapLeft = 0L
+        var phraseGain = 1.0
         var lastFlush = SystemClock.elapsedRealtime()
         var error: String? = null
 
@@ -326,6 +336,29 @@ object Recorder {
                         val t = toneSamples + i
                         val on = (t / rate) % 5 == 0L
                         if (on) pcm[i] = (pcm[i] + (sin(2.0 * Math.PI * 440.0 * t / rate) * 9000).toInt()).coerceIn(-32768, 32767).toShort()
+                    }
+                    toneSamples += chunk
+                }
+                if (voice) {
+                    // Speech-like: filtered noise shaped into ~4 syllables a second, in phrases
+                    // of 1.5–4 s with short pauses between them.
+                    for (i in 0 until chunk) {
+                        if (phraseLeft <= 0 && gapLeft <= 0) {
+                            phraseLeft = (rate * (1.5 + vrnd.nextDouble() * 2.5)).toLong()
+                            gapLeft = (rate * (0.25 + vrnd.nextDouble() * 0.9)).toLong()
+                            phraseGain = 0.45 + vrnd.nextDouble() * 0.55
+                        }
+                        var v = 0.0
+                        if (phraseLeft > 0) {
+                            phraseLeft--
+                            val t = toneSamples + i
+                            val syl = 0.5 - 0.5 * Math.cos(2.0 * Math.PI * t * 4.3 / rate + Math.sin(t * 0.7 / rate) * 3)
+                            val n = vrnd.nextGaussian()
+                            lp += 0.25 * (n - lp)
+                            hp += 0.02 * (lp - hp)
+                            v = (lp - hp) * syl * syl * phraseGain * 14000
+                        } else gapLeft--
+                        pcm[i] = (pcm[i] + v.toInt()).coerceIn(-32768, 32767).toShort()
                     }
                     toneSamples += chunk
                 }

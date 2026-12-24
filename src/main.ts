@@ -292,6 +292,7 @@ async function startRecording(): Promise<void> {
       skipSilence: s.skipSilence,
       silenceLevel: s.silenceLevel,
       testTone: testTone,
+      testVoice: testVoice,
     };
     const status = fake ? fakeStart(prep.id, prep.name) : await kit<RecStatus>("rec_start", args);
     rec.levels = [];
@@ -1408,11 +1409,13 @@ function fakeStop(): { id: string; durationMs: number; empty: boolean; error?: s
 // ---- Test hooks (debug builds only) -----------------------------------------------------
 
 let testTone = false;
+let testVoice = false;
 if (debug) {
   (window as unknown as Record<string, unknown>).__em = {
     /** Record with a test tone that comes and goes (1 s on, 4 s off). */
-    record: async (opts: { tone?: boolean; skip?: boolean; quality?: Settings["quality"] } = {}) => {
+    record: async (opts: { tone?: boolean; voice?: boolean; skip?: boolean; quality?: Settings["quality"] } = {}) => {
       testTone = !!opts.tone;
+      testVoice = !!opts.voice;
       if (opts.skip !== undefined || opts.quality) {
         await setSettings({ ...view.settings, skipSilence: opts.skip ?? view.settings.skipSilence, quality: opts.quality ?? view.settings.quality });
       }
@@ -1474,6 +1477,16 @@ if (debug) {
       return view.recordings.length;
     },
     back: goBack,
+    /** Names the bookmarks made in the recording in progress. */
+    label: async (labels: string[]) => {
+      for (let i = 0; i < labels.length && i < rec.marks.length; i++) {
+        rec.marks[i].label = labels[i];
+        await kit("rec_label", { index: i, label: labels[i] }).catch(() => {});
+      }
+      renderMarks(false);
+      return rec.marks.length;
+    },
+    settings: settingsSheet,
   };
 }
 
