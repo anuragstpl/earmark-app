@@ -24,8 +24,18 @@ VIEWDIR=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).dir" | tr -d '"')
 REAL=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).recordings[0].file" | tr -d '"')
 echo "recordings in $VIEWDIR, real file $REAL"
 python3 "$HERE/store_library.py" "$HERE/emlib" > "$OUT/store-library.txt"
+# Each sample's audio is the recording made above, padded with an MP4 "free" box so its file
+# size matches its length at High quality (about 16 KB a second).
+adb exec-out run-as "$PKG" cat "$VIEWDIR/$REAL" > "$HERE/emlib-real.m4a"
 while read -r id cat; do
-  adb shell run-as "$PKG" cp "$VIEWDIR/$REAL" "$VIEWDIR/$id.m4a" < /dev/null
+  python3 -c "
+import json,struct,sys
+src,dst,meta=sys.argv[1:4]
+d=json.load(open(meta)); want=d['durationMs']*16
+a=open(src,'rb').read(); pad=max(0,want-len(a)-8)
+open(dst,'wb').write(a+struct.pack('>I',pad+8)+b'free'+bytes(pad))" "$HERE/emlib-real.m4a" "$HERE/emlib/$id.m4a" "$HERE/emlib/$id.done.json"
+  adb push "$HERE/emlib/$id.m4a" "/data/local/tmp/$id.m4a" >/dev/null < /dev/null
+  adb shell run-as "$PKG" cp "/data/local/tmp/$id.m4a" "$VIEWDIR/$id.m4a" < /dev/null
 done < "$OUT/store-library.txt"
 for f in "$HERE"/emlib/*.wave "$HERE"/emlib/*.done.json; do
   n=$(basename "$f")
