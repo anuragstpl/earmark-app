@@ -8,8 +8,14 @@ source "$(dirname "$0")/head.sh"
 source "$(dirname "$0")/store-head.sh"
 store_setup
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
-js "(async()=>{$W const r=await __em.record({voice:true, skip:false, quality:'high'}); await w(26000); await __em.mark(); await w(45000); await __em.mark(); await w(50000); await __em.mark(); await w(20000); await __em.label(['Newton’s second law','Exam question','Worked example']); await w(8000); return r + ' | ' + __em.rec()})()"
+js "(async()=>{$W const r=await __em.record({voice:true, skip:false, quality:'high'}); await w(26000); await __em.mark(); await w(25000); return r + ' | ' + __em.rec()})()"
+js "(async()=>{$W await w(20000); await __em.mark(); await w(30000); return __em.rec()})()"
+js "(async()=>{$W await w(20000); await __em.mark(); await w(20000); await __em.label(['Newton’s second law','Exam question','Worked example']); await w(8000); return __em.rec()})()"
 sshot 1-recording 0.5
+# Snooze the emulator's own notices (serial console, keyboard) so only Earmark's shows.
+for k in $(adb shell dumpsys notification --noredact | grep -o 'key=0|android|[^ :]*' | sed 's/key=//' | sort -u); do
+  adb shell cmd notification snooze --for 600000 "$k" >/dev/null 2>&1 < /dev/null
+done
 adb shell cmd statusbar expand-notifications; sleep 3
 sshot 4-notification 0.5
 adb shell cmd statusbar collapse; sleep 2
@@ -19,7 +25,7 @@ REAL=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).recordings[0].file" | tr 
 echo "recordings in $VIEWDIR, real file $REAL"
 python3 "$HERE/store_library.py" "$HERE/emlib" > "$OUT/store-library.txt"
 while read -r id cat; do
-  adb shell run-as "$PKG" cp "$VIEWDIR/$REAL" "$VIEWDIR/$id.m4a"
+  adb shell run-as "$PKG" cp "$VIEWDIR/$REAL" "$VIEWDIR/$id.m4a" < /dev/null
 done < "$OUT/store-library.txt"
 for f in "$HERE"/emlib/*.wave "$HERE"/emlib/*.done.json; do
   n=$(basename "$f")
