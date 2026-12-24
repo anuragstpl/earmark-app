@@ -14,7 +14,7 @@ js "(async()=>{$W await w(20000); await __em.mark(); await w(20000); await __em.
 sshot 1-recording 0.5
 # Snooze the emulator's own notices (serial console, keyboard) so only Earmark's shows.
 for k in $(adb shell dumpsys notification --noredact | grep -o 'key=0|android|[^ :]*' | sed 's/key=//' | sort -u); do
-  adb shell cmd notification snooze --for 600000 "$k" >/dev/null 2>&1 < /dev/null
+  adb shell "cmd notification snooze --for 600000 '$k'" >/dev/null 2>&1 < /dev/null
 done
 adb shell cmd statusbar expand-notifications; sleep 3
 sshot 4-notification 0.5
