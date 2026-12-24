@@ -14,19 +14,20 @@ echo "== record with a tone, two bookmarks"
 js "(async()=>{$W const r=await __em.record({tone:true, skip:false}); await w(2500); await __em.mark(); await w(2500); await __em.mark(); await w(1500); return r + ' | ' + __em.rec()})()"
 shot 02-recording
 
-echo "== app in the background: notification and its Bookmark button"
+echo "== app in the background: the notification's Bookmark and Resume buttons (paused, so the screen holds still for uiautomator)"
+js "(async()=>{await __em.pause(); return __em.rec()})()"
 adb shell input keyevent KEYCODE_HOME; sleep 3
 adb shell dumpsys notification --noredact | grep -A3 -i "pkg=$PKG" | head -12 > "$OUT/notification.txt"; cat "$OUT/notification.txt"
 adb shell cmd statusbar expand-notifications; sleep 3
 shot 03-notification
 find_button() {
   for _ in 1 2 3; do
-    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
+    adb shell uiautomator dump /sdcard/ui.xml 2>&1 | tail -1 >> "$OUT/uidump.txt"; adb pull /sdcard/ui.xml "$OUT/ui.xml" >/dev/null 2>&1
     XY=$(python3 -c "
 import re,xml.etree.ElementTree as E
 for n in E.parse('$OUT/ui.xml').getroot().iter('node'):
   t=((n.get('text') or '')+' '+(n.get('content-desc') or '')).strip().lower()
-  if t=='bookmark' or t.startswith('bookmark '):
+  if t=='$1' or t.startswith('$1 '):
     a=list(map(int,re.findall(r'\\d+',n.get('bounds'))));print((a[0]+a[2])//2,(a[1]+a[3])//2);break" 2>/dev/null)
     [ -n "$XY" ] && return 0; sleep 2
   done
@@ -34,9 +35,13 @@ for n in E.parse('$OUT/ui.xml').getroot().iter('node'):
 import xml.etree.ElementTree as E
 print([n.get('text') for n in E.parse('$OUT/ui.xml').getroot().iter('node') if n.get('text')][:40])" 2>/dev/null
 }
-find_button
+find_button bookmark
 echo "bookmark button at: $XY"
 [ -n "$XY" ] && adb shell input tap $XY; sleep 2
+find_button resume
+echo "resume button at: $XY"
+[ -n "$XY" ] && adb shell input tap $XY; sleep 2
+shot 03c-after-buttons
 adb shell cmd statusbar collapse; sleep 1
 adb shell am start -n "$PKG/.MainActivity" >/dev/null; sleep 3
 js "__em.rec()"

@@ -1,0 +1,46 @@
+TITLE
+Earmark: Voice Recorder
+
+SHORT DESCRIPTION
+Voice recorder with bookmarks: records with screen off, skips silence, free trim
+
+FULL DESCRIPTION
+Earmark is a voice recorder that marks the moments that matter. Tap the bookmark while you record a lecture, meeting or interview, even from the notification with your phone locked, and later jump straight back to it. Earmark keeps recording with the screen off or another app open, can skip long silences, and if your phone ever cuts a recording short, it rescues the sound up to that point. Every feature is free: no subscription, no account and no recording limit. One small banner keeps it that way.
+
+BOOKMARK WHILE YOU RECORD
+• One tap marks the moment: the key point of a lecture, an action item, a great idea
+• Bookmark from the notification without unlocking your phone
+• Name bookmarks, and jump between them in the player
+• Search your recordings by name, category or bookmark
+
+RECORDS WHEN IT MATTERS
+• Keeps recording with the screen off or while you use other apps
+• Pause and resume, from the app or the notification
+• Skip silence: long quiet stretches aren't recorded, so playback is all content
+• Rescue: if your phone stops a recording (a crash or a flat battery), the audio up to that point is saved
+• High (48 kHz), Standard or Voice quality AAC, about 14 to 56 MB an hour
+
+PLAY BACK AND TIDY UP
+• Playback at 0.75× to 2×, and 10-second skip back
+• Trim the start and end and save a trimmed copy; the original is kept
+• Waveform with your bookmarks on it
+• Categories like Lectures, Meetings and Ideas, or your own
+• Share as an M4A audio file
+
+GOOD FOR
+• Lectures and classes, meetings and interviews
+• Voice memos, song ideas and rehearsals
+• Journalists, students, researchers and podcasters
+
+PRIVATE BY DESIGN
+• No account and no sign-up; we run no server
+• Recordings stay on your phone; nothing is uploaded or transcribed
+
+A free voice recorder, audio recorder and voice memo app.
+
+CATEGORY
+Productivity
+
+CONTACT
+Website: https://anuragstpl.github.io/earmark/
+Privacy policy: https://anuragstpl.github.io/earmark/privacy/
