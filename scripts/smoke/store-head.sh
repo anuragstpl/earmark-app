@@ -22,5 +22,10 @@ store_setup() {
 nobanner() {
   js "(async()=>{await window.__TAURI_INTERNALS__.invoke('plugin:mobilekit|hide_banner'); await new Promise(r=>setTimeout(r,600)); return 'banner ' + getComputedStyle(document.documentElement).getPropertyValue('--banner')})()"
 }
-# A store screenshot: shot <name> after the screen settles.
-sshot() { sleep "${2:-1}"; adb exec-out screencap -p > "$OUT/store-$1.png"; }
+# A store screenshot: shot <name> after the screen settles. Some screens show the banner again
+# (to match its colour), so it is hidden again first.
+sshot() {
+  python3 "$HERE/cdp.py" "window.__TAURI_INTERNALS__.invoke('plugin:mobilekit|hide_banner').then(()=>'ok')" >/dev/null 2>&1
+  sleep "${2:-1}"; sleep 0.6
+  adb exec-out screencap -p > "$OUT/store-$1.png"
+}
