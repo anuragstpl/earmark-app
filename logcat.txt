@@ -1,0 +1,600 @@
+12-24 10:35:33.159   536   612 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 290944ms for start-requested
+12-24 10:35:33.159   536   612 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 300944ms for start-requested
+12-24 10:35:33.159   536   612 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 310944ms for start-requested
+12-24 10:35:33.168  1070  1398 D BtGatt.ScanManager: app died, unregister scanner - 1
+12-24 10:35:33.191  1070  1398 D BtGatt.ScanManager: app died, unregister scanner - 2
+12-24 10:35:33.219  5306  5306 E .gms.persistent: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:35:33.238   536   563 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 866ms for other
+12-24 10:35:33.238   536   563 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 10866ms for other
+12-24 10:35:33.238   536   563 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 20866ms for other
+12-24 10:35:33.238   536   563 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 30866ms for other
+12-24 10:35:33.268  5306  5306 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-24 10:35:33.269  5306  5306 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-24 10:35:33.431  5352  5352 E gle.android.gms: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:35:33.467  5352  5352 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-24 10:35:33.467  5352  5352 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-24 10:35:34.119  5352  5429 I GmsDebugLogger: [73] 1801
+12-24 10:35:34.123  5352  5429 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-24 10:35:34.200  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:34.331  5352  5425 W libc    : Access denied finding property "ro.hardware.chipname"
+12-24 10:35:34.374  5352  5426 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:34.526  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:34.560  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:35:34.608   536   950 I ActivityManager: Process com.google.android.gms.ui (pid 4386) has died: fg  SVC 
+12-24 10:35:34.608   536   950 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 1000ms for start-requested
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:34.798  5306  5527 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:35:34.804  5352  5429 I GmsDebugLogger: [46] container:2318189190800
+12-24 10:35:34.810  5352  5429 I GmsDebugLogger: [83] 1 [maps_core, mlkit.barcode.ui, mlkit.ocr.common, tflite_dynamite, vision.ocr]
+12-24 10:35:34.848  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:34.851  5352  5428 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-24 10:35:34.854  5352  5428 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-24 10:35:34.893  5352  5413 I GmsDebugLogger: [73] 1801
+12-24 10:35:34.895  5352  5413 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:35:34.897  5352  5413 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:35:34.936  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:34.939  5352  5428 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:231112103100800]
+12-24 10:35:34.942  5352  5428 I GmsDebugLogger: [83] 1 [maps_core]
+12-24 10:35:34.960  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:34.963  5352  5428 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-24 10:35:34.965  5352  5428 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-24 10:35:35.011  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:35.014  5352  5428 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-24 10:35:35.017  5352  5428 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-24 10:35:35.048  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:35.050  5352  5428 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:35:35.052  5352  5428 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:35:35.094  5352  5428 I GmsDebugLogger: [73] 1801
+12-24 10:35:35.095  5352  5428 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-24 10:35:35.097  5352  5428 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-24 10:35:35.385  3368  5304 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 10:35:35.385  3368  5304 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 10:35:35.640  5556  5556 E .android.gms.ui: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:35:35.679  5556  5556 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+12-24 10:35:35.679  5556  5556 D nativeloader: InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+12-24 10:35:36.055  5607  5607 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 10:35:36.061  5607  5607 I AndroidRuntime: Using default boot image
+12-24 10:35:36.062  5607  5607 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:35:36.143  5607  5607 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 10:35:36.180  5607  5607 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-24 10:35:36.186  5607  5607 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-24 10:35:36.186  5607  5607 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-24 10:35:36.187  5607  5607 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:35:37.233  5607  5607 D AndroidRuntime: Shutting down VM
+12-24 10:35:37.948   536   611 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:35:37.948   536   611 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-24 10:35:37.948   536   611 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:37.948   536   611 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:35:37.948   536   611 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:35:38.148   536  2503 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 10:35:38.154   880   920 V WindowManagerShell: Transition requested: android.os.BinderProxy@1a38f95 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=102441 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@aa1b8aa} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{a9b9c9b com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:35:38.214   536   564 I ActivityManager: Start proc 5653:com.anuragstpl.earmark/u0a192 for next-top-activity {com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}
+12-24 10:35:38.262   536  2552 D CoreBackPreview: Window{7777942 u0 Splash Screen com.anuragstpl.earmark}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1df2c84, mPriority=0, mIsAnimationCallback=false}
+12-24 10:35:38.538     0     0 W binder_debug: 2 callbacks suppressed
+12-24 10:35:38.588   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3e91803, appThread = android.app.IApplicationThread$Stub$Proxy@4e25380, debugName = LauncherToDream }}
+12-24 10:35:38.588   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ecebdb9, appThread = android.app.IApplicationThread$Stub$Proxy@1eb55fe, debugName = QuickstepLaunchHome }}
+12-24 10:35:38.590   536   553 V WindowManager: Sent Transition #8 createdAt=12-24 10:35:38.141 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=102441 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{75d0eb8 Task{3783656 #8 type=standard A=10192:com.anuragstpl.earmark}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{76b8491 com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:35:38.593   536   553 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{75d0eb8 Task{3783656 #8 type=standard A=10192:com.anuragstpl.earmark}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xa62fca3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6305e64 Task{b6080fb #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xa3c203 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-24 10:35:38.753  5653  5653 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:35:38.753  5653  5653 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:35:39.027  5653  5653 D nativeloader: Configuring clns-6 for other apk /data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/lib/x86_64:/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.anuragstpl.earmark
+12-24 10:35:39.034  5653  5653 V GraphicsEnvironment: ANGLE GameManagerService for com.anuragstpl.earmark: false
+12-24 10:35:39.034  5653  5653 V GraphicsEnvironment: com.anuragstpl.earmark is not listed in per-application setting
+12-24 10:35:39.250   536  1852 D CoreBackPreview: Window{372662e u0 com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9a6953, mPriority=0, mIsAnimationCallback=false}
+12-24 10:35:39.496  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:35:39.516   536   553 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:35:39.522   536   553 I ActivityTaskManager: Displayed com.anuragstpl.earmark/.MainActivity for user 0: +1s373ms
+12-24 10:35:39.525  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:35:39.528  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getCacheDir
+12-24 10:35:39.549   536  2174 I ImeTracker: com.anuragstpl.earmark:1fddc52f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 10:35:39.550   536  2174 I ImeTracker: com.anuragstpl.earmark:1fddc52f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 10:35:39.562   536  2174 W InputManager-JNI: Input channel object '7777942 Splash Screen com.anuragstpl.earmark (client)' was disposed without first being removed with the input manager!
+12-24 10:35:39.566   536  2080 D CoreBackPreview: Window{7777942 u0 Splash Screen com.anuragstpl.earmark EXITING}: Setting back callback null
+12-24 10:35:39.605  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, false)
+12-24 10:35:39.791  5653  5721 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.anuragstpl.earmark/app_webview/variations_seed_new"
+12-24 10:35:39.792  5653  5721 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.anuragstpl.earmark/app_webview/variations_seed"
+12-24 10:35:40.093  1096  1096 D CarrierSvcBindHelper: onPackageModified: com.anuragstpl.earmark
+12-24 10:35:40.126  1096  1391 D ImsResolver: maybeAddedImsService, packageName: com.anuragstpl.earmark
+12-24 10:35:40.144   536   564 I ActivityManager: Start proc 5743:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.anuragstpl.earmark/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 10:35:40.173  1141  1141 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 10:35:40.182  5743  5743 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:35:40.194  1720  1720 I AiAiEcho: AppFetcherImpl onPackageChanged com.anuragstpl.earmark.
+12-24 10:35:40.228  1720  2760 I AiAiEcho: AppIndexer Package:[com.anuragstpl.earmark] UserProfile:[0] Enabled:[true].
+12-24 10:35:40.228  1720  2760 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.anuragstpl.earmark], userId:[0], reason:[package is updated.].
+12-24 10:35:40.254  5352  5427 I GmsDebugLogger: [73] 1801
+12-24 10:35:40.256  5352  5427 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:231112103100800]
+12-24 10:35:40.271  5352  5427 I GmsDebugLogger: [83] 1 [maps_core]
+12-24 10:35:40.372  5743  5743 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 10:35:40.446   536   564 I ActivityManager: Start proc 5779:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-24 10:35:40.472  5779  5779 E iew:webview_apk: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:35:40.482   536   949 D ConnectivityService: requestNetwork for uid/pid:10192/5653 activeRequest: null callbackRequest: 142 [NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:35:40.485   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:40.485   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:40.485   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:40.485   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:40.531  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:35:40.676  3368  5304 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 10:35:40.684  3368  5304 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 10:35:40.952  5352  5423 W libc    : Access denied finding property "ro.hardware.chipname"
+12-24 10:35:41.005  5779  5819 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-24 10:35:41.236  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:35:41.255  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:35:41.255  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:35:41.256  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recStatus
+12-24 10:35:41.259  5352  5413 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-24 10:35:41.356  5743  5826 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-24 10:35:41.358  5743  5826 E chromium: [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-24 10:35:41.367  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: getLayout
+12-24 10:35:41.643  5352  5424 I GmsDebugLogger: [73] 1801
+12-24 10:35:41.648  5352  5424 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-24 10:35:41.664  5352  5424 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:41.744  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:35:41.796  5306  5366 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:35:41.836  5352  5424 I GmsDebugLogger: [73] 1801
+12-24 10:35:41.845  5352  5424 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-24 10:35:41.851  5352  5424 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-24 10:35:41.885  5352  5413 I GmsDebugLogger: [73] 1801
+12-24 10:35:41.889  5352  5413 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:35:41.916  5352  5413 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:35:42.801  3368  5304 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 10:35:42.801  3368  5304 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 10:35:44.282  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: setSystemBars
+12-24 10:35:44.746  5653  5889 D ProfileInstaller: Installing profile for com.anuragstpl.earmark
+12-24 10:35:44.885  5653  5653 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-24 10:35:44.992   536  1848 D ConnectivityService: requestNetwork for uid/pid:10192/5653 activeRequest: null callbackRequest: 145 [NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:35:44.994   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:44.997   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:44.998   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:44.998   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.035   536  1848 D ConnectivityService: requestNetwork for uid/pid:10192/5653 activeRequest: null callbackRequest: 147 [NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:35:45.036   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.036   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.037   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.037   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.153  5653  5915 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.earmark/cache/1743000482668.dm': No such file or directory
+12-24 10:35:45.161  5653  5915 D zzawv   : File /data/user/0/com.anuragstpl.earmark/cache/1743000482668.dex not found. No need for deletion
+12-24 10:35:45.288   536  1852 D ConnectivityService: requestNetwork for uid/pid:10192/5653 activeRequest: null callbackRequest: 149 [NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:35:45.290   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.290   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.291   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.291   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.306   536   950 D ConnectivityService: requestNetwork for uid/pid:10192/5653 activeRequest: null callbackRequest: 151 [NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:35:45.307   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.308   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.308   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.309   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:35:45.614  5653  5949 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.earmark/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-24 10:35:45.777  5653  5653 W pool-9-thread-7: type=1400 audit(0.0:56): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.earmark/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=329168 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.earmark
+12-24 10:35:45.801  5653  5961 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.earmark.  Requires 243734000 but found 231818047
+12-24 10:35:46.029  5653  5653 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-24 10:35:46.167  5653  5653 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-24 10:35:48.986  5653  5653 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-24 10:35:50.848  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:50.929  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.202  5306  5841 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.264  5306  5841 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.290  5306  6008 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.345  5306  6008 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.389  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.424  5306  5487 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.458  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.486  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.534  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.548  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.556  5306  5487 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.566  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.584  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:51.736  1874  2487 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-24 10:35:51.911  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:52.015  1874  2489 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-24 10:35:52.030  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:52.073  5352  6010 I GmsDebugLogger: [73] 1801
+12-24 10:35:52.077  5352  6010 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:35:52.080  5352  6010 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:35:52.086  5306  5841 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:52.159  5306  5841 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:52.233  1874  2443 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-24 10:35:54.792  6053  6053 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 10:35:54.797  6053  6053 I AndroidRuntime: Using default boot image
+12-24 10:35:54.797  6053  6053 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:35:54.885  6053  6053 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 10:35:54.925  6053  6053 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-24 10:35:54.929  6053  6053 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-24 10:35:54.929  6053  6053 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-24 10:35:54.930  6053  6053 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:35:55.855  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.020  6053  6053 D AndroidRuntime: Shutting down VM
+12-24 10:35:56.154  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.189  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.211  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.227  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.244  5306  6024 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.264  5306  6024 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.311  5352  5996 I GmsDebugLogger: [73] 1801
+12-24 10:35:56.313  5352  5996 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:35:56.317  5352  5996 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:35:56.330  5306  6024 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.344  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.371  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.397  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.403  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.420  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.446  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.454  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.485  5306  5482 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.502  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.511  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.527  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.555  5306  6027 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.572  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.578  5306  5484 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.584  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:56.591  5306  5502 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:57.192  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, true)
+12-24 10:35:57.393  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, true)
+12-24 10:35:57.534  5306  5482 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:57.617   536   553 V WindowManager:     info={id=9 t=CHANGE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{f69cf26 type=2024 android.os.BinderProxy@8d44281})/@0x484a36e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{a05844e type=2024 android.os.BinderProxy@1767349})/@0x5501ae9 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{b81330e type=2019 android.os.BinderProxy@1550610})/@0xe272770 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=CHANGE f=TRANSLUCENT|FLAG_IS_SYSTEM_WINDOW p=WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=WindowToken{cc7802f type=2000 android.os.BinderProxy@6bc9c09})/@0x30e05b3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{75d0eb8 Task{3783656 #8 type=standard A=10192:com.anuragstpl.earmark}}} m=CHANGE f=NONE p=WCT{RemoteToken{8db887a DefaultTaskDisplayArea@126682624}} leash=Surface(name=Task=8)/@0xa62fca3 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{8db887a DefaultTaskDisplayArea@126682624}} m=CHANGE f=NONE p=WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} leash=Surface(name=DefaultTaskDisplayArea)/@0xe56f2b2 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{d867ca5 Display{#0 state=ON size=1080x1920 ROTATION_0}}} m=CHANGE f=IS_DISPLAY leash=Surface(name=WindowedMagnification:0:31)/@0xfe3b307 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-24 10:35:57.937  5306  5482 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:58.372  5306  6034 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:58.492  1874  2489 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-24 10:35:58.528  5306  6034 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:58.885  5306  6034 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:59.076  5306  6034 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:59.269  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:59.291  5306  6155 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:59.508  1874  2443 W A       : Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-24 10:35:59.748  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:35:59.752   536  1851 I ActivityManager: Force stopping com.anuragstpl.earmark appid=10192 user=0: from pid 6168
+12-24 10:35:59.756   536  1851 I ActivityManager: Killing 5653:com.anuragstpl.earmark/u0a192 (adj 0): stop com.anuragstpl.earmark due to from pid 6168
+12-24 10:35:59.758   536  1851 I ActivityManager: Killing 5743:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0 (adj 0): isolated not needed
+12-24 10:35:59.776   536  1851 W ActivityTaskManager: Force removing ActivityRecord{8ffb618 u0 com.anuragstpl.earmark/.MainActivity t8 f}}: app died, no saved state
+12-24 10:35:59.782   880   920 V WindowManagerShell: Transition requested: android.os.BinderProxy@869d300 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=0 lastActiveTime=102982 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5590739} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:00.014     0     0 I binder  : undelivered transaction 618742, process died.
+12-24 10:36:00.016     0     0 I binder  : undelivered transaction 618743, process died.
+12-24 10:36:00.027     0     0 I binder  : undelivered transaction 618744, process died.
+12-24 10:35:59.820   536  1855 I ImeTracker: com.anuragstpl.earmark:fbc7377: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-24 10:35:59.822   536   811 D ConnectivityService: releasing NetworkRequest [ REQUEST id=143, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ] (release request)
+12-24 10:36:00.037     0     0 I binder  : undelivered transaction 618789, process died.
+12-24 10:35:59.826   536  1855 I ImeTracker: com.anuragstpl.earmark:fbc7377: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 10:35:59.826   536   811 D ConnectivityService: releasing NetworkRequest [ REQUEST id=146, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ] (release request)
+12-24 10:35:59.827   536   811 D ConnectivityService: releasing NetworkRequest [ REQUEST id=148, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ] (release request)
+12-24 10:35:59.828   536   811 D ConnectivityService: releasing NetworkRequest [ REQUEST id=150, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ] (release request)
+12-24 10:35:59.828   536   811 D ConnectivityService: releasing NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ] (release request)
+12-24 10:35:59.842   536  2558 W WindowManager: Failed to deliver inset control state change to w=Window{372662e u0 com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}
+12-24 10:35:59.849   536  1699 I WindowManager: WIN DEATH: Window{372662e u0 com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}
+12-24 10:35:59.849   536  1699 W InputManager-JNI: Input channel object '372662e com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity (client)' was disposed without first being removed with the input manager!
+12-24 10:35:59.866  1096  1096 D CarrierSvcBindHelper: onHandleForceStop: [com.anuragstpl.earmark]
+12-24 10:35:59.869   536   611 V ActivityManager: Got obituary of 5653:com.anuragstpl.earmark
+12-24 10:35:59.930  5306  6014 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:00.186   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@88f0218, appThread = android.app.IApplicationThread$Stub$Proxy@e176471, debugName = LauncherToDream }}
+12-24 10:36:00.187   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }}
+12-24 10:36:00.188   536   553 V WindowManager: Sent Transition #10 createdAt=12-24 10:35:59.776 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=0 lastActiveTime=102982 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{75d0eb8 Task{3783656 #8 type=standard A=10192:com.anuragstpl.earmark}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:00.192   536   553 V WindowManager:     info={id=10 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{75d0eb8 Task{3783656 #8 type=standard A=10192:com.anuragstpl.earmark}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0xa62fca3 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{6305e64 Task{b6080fb #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xa3c203 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{e67cbeb token=android.os.Binder@a6ed33a})/@0xb0f4d91 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-24 10:36:00.214   536  2503 W WindowManager: Exception thrown during dispatchAppVisibility Window{372662e u0 com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity EXITING}
+12-24 10:36:01.869   880   920 V WindowManagerShell: Transition requested: android.os.BinderProxy@5638fc7 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=126162 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c1d09f4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{81dc51d com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:01.871   536  1979 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 10:36:01.901   536   564 I ActivityManager: Start proc 6184:com.anuragstpl.earmark/u0a192 for next-top-activity {com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}
+12-24 10:36:01.927   536   868 D CoreBackPreview: Window{756b472 u0 Splash Screen com.anuragstpl.earmark}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1c5a61f, mPriority=0, mIsAnimationCallback=false}
+12-24 10:36:02.124  6184  6184 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:36:02.124  6184  6184 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:36:02.207   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@88f0218, appThread = android.app.IApplicationThread$Stub$Proxy@e176471, debugName = LauncherToDream }}
+12-24 10:36:02.207   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }}
+12-24 10:36:02.213   536   553 V WindowManager: Sent Transition #11 createdAt=12-24 10:36:01.846 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=126162 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{83eae87 Task{c1cb927 #9 type=standard A=10192:com.anuragstpl.earmark}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{f47a1b4 com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:02.213   536   553 V WindowManager:     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{83eae87 Task{c1cb927 #9 type=standard A=10192:com.anuragstpl.earmark}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x9dc1ca1 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{6305e64 Task{b6080fb #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xa3c203 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-24 10:36:02.654  6184  6184 D nativeloader: Configuring clns-6 for other apk /data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/lib/x86_64:/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.anuragstpl.earmark
+12-24 10:36:02.669  6184  6184 V GraphicsEnvironment: ANGLE GameManagerService for com.anuragstpl.earmark: false
+12-24 10:36:02.669  6184  6184 V GraphicsEnvironment: com.anuragstpl.earmark is not listed in per-application setting
+12-24 10:36:02.961  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:36:02.972   536  1981 D CoreBackPreview: Window{48bfd6f u0 com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b4edb5a, mPriority=0, mIsAnimationCallback=false}
+12-24 10:36:03.237  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:36:03.239  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getCacheDir
+12-24 10:36:03.276   536   553 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:36:03.307   536  1981 W InputManager-JNI: Input channel object '756b472 Splash Screen com.anuragstpl.earmark (client)' was disposed without first being removed with the input manager!
+12-24 10:36:03.311   536   949 D CoreBackPreview: Window{756b472 u0 Splash Screen com.anuragstpl.earmark EXITING}: Setting back callback null
+12-24 10:36:03.318   536   553 I ActivityTaskManager: Displayed com.anuragstpl.earmark/.MainActivity for user 0: +1s419ms
+12-24 10:36:03.724   536   564 I ActivityManager: Start proc 6223:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.anuragstpl.earmark/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 10:36:03.741  6223  6223 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-24 10:36:03.776  6223  6223 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 10:36:03.901   536   949 D ConnectivityService: requestNetwork for uid/pid:10192/6184 activeRequest: null callbackRequest: 155 [NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:36:03.904   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:03.904   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:03.905   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:03.905   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=156, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:03.962  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: path, command: getDataDir
+12-24 10:36:04.074   536  2503 I ImeTracker: com.anuragstpl.earmark:d5d65ea5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 10:36:04.074   536  2503 I ImeTracker: com.anuragstpl.earmark:d5d65ea5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 10:36:04.106  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, false)
+12-24 10:36:06.514  5352  6036 I GmsDebugLogger: [73] 1801
+12-24 10:36:06.521  5352  6036 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:06.659  5352  6036 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:07.712  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:36:07.773  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:36:07.773  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: registerListener
+12-24 10:36:07.774  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recStatus
+12-24 10:36:07.812  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: getLayout
+12-24 10:36:08.067  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: setSystemBars
+12-24 10:36:08.713  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: showBanner
+12-24 10:36:08.714  6184  6282 D ProfileInstaller: Installing profile for com.anuragstpl.earmark
+12-24 10:36:08.857   536  2558 D ConnectivityService: requestNetwork for uid/pid:10192/6184 activeRequest: null callbackRequest: 158 [NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:36:08.859   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.859   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.860   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.860   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.903   536   949 D ConnectivityService: requestNetwork for uid/pid:10192/6184 activeRequest: null callbackRequest: 160 [NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:36:08.905   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.906   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.906   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:08.906   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=161, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:09.308   536   949 D ConnectivityService: requestNetwork for uid/pid:10192/6184 activeRequest: null callbackRequest: 162 [NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-24 10:36:09.313   536   804 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:09.314   536   804 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:09.314   536   804 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:09.314   536   804 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=163, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: com.anuragstpl.earmark UnderlyingNetworks: Null] ]
+12-24 10:36:09.437  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.449  6184  6311 W ziparchive: Unable to open '/data/user/0/com.anuragstpl.earmark/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.dm': No such file or directory
+12-24 10:36:09.507  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.547  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.582  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.589  6184  6184 W AdWorker(Defaul: type=1400 audit(0.0:60): avc:  granted  { execute } for  path="/data/data/com.anuragstpl.earmark/app_pccache/6/DF669A035904711BBC0EA06EC919FF30289C5A3B/pcam.jar" dev="dm-40" ino=329168 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c192,c256,c512,c768 tclass=file app=com.anuragstpl.earmark
+12-24 10:36:09.609  6184  6357 W GooglePlayServicesUtil: Google Play services out of date for com.anuragstpl.earmark.  Requires 243734000 but found 231818047
+12-24 10:36:09.615  5306  6322 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.657  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.716  5306  6330 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.763  5306  6335 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.785  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.852  5352  6352 I GmsDebugLogger: [73] 1801
+12-24 10:36:09.856  5352  6352 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:09.877  5352  6352 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:09.899  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.909  6184  6184 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-24 10:36:09.930  5306  6335 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:09.960  5306  6335 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.004  5306  6335 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.010  5306  6330 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.036  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.042  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.057  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.075  6184  6184 I chromium: [INFO:CONSOLE(1116)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/mad/sdk/native/production/sdk-core-v40-impl.js?n=true&lv=sdk_20190107_RC02 (1116)
+12-24 10:36:10.094  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.097  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.142  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.150  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.155  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.160  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.193  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.230  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.239  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.250  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.279  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.306  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.343  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.384  5306  5488 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.407  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.430  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.443  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.460  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.517  5352  6337 I GmsDebugLogger: [73] 1801
+12-24 10:36:10.519  5352  6337 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:10.520  5306  6327 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.544  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.594  5352  6337 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:10.599  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.634  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.679  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.691  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.705  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.722  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.727  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.749  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.754  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.760  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.764  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.767  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.789  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.795  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.803  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.828  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.838  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.847  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.860  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.880  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.893  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.903  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.915  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.923  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.929  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.935  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.940  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.945  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.951  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.956  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.960  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.969  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.976  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.985  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.991  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:10.995  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.000  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.008  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.014  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.020  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.026  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.032  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.041  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.050  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.056  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.063  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.070  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.080  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.088  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.093  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.104  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.110  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.117  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.122  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.128  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.133  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.139  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.145  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.150  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.156  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.162  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.168  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.173  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.182  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.191  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.196  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.205  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.210  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.218  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.236  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.245  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.255  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.273  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.278  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.282  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.289  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.292  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.297  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.302  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.308  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.313  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.319  5306  6336 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.324  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.331  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.336  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.341  5306  6333 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.347  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.352  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.365  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.370  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.377  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.382  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.387  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.392  5306  6323 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.396  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.401  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.436  5306  6321 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.452  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.499  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.522  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.542  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.563  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.599  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.641  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.677  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.720  5306  6322 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.736  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.761  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.788  5306  6320 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.835  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.889  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.925  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:11.957  5306  6334 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.025  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.031  5306  6328 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.046  5306  6328 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.051  5306  6330 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.059  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.063  5306  6326 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.066  5306  6328 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.097  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.112  5306  6324 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.114  5306  6328 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.118  5306  6328 I NamespaceManager: Package com.google.android.crashrecovery name not found! Using module version.
+12-24 10:36:12.912  6184  6184 I chromium: [INFO:CONSOLE(1123)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1123)
+12-24 10:36:15.415  6406  6406 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 10:36:15.419  6406  6406 I AndroidRuntime: Using default boot image
+12-24 10:36:15.419  6406  6406 I AndroidRuntime: Leaving lock profiling enabled
+12-24 10:36:15.482  6406  6406 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-24 10:36:15.511  6406  6406 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-24 10:36:15.511  6406  6406 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-24 10:36:15.512  6406  6406 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-24 10:36:15.512  6406  6406 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 10:36:16.557  6406  6406 D AndroidRuntime: Shutting down VM
+12-24 10:36:17.007  3368  3968 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 10:36:17.007  3368  3968 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 10:36:20.621  5352  6435 I GmsDebugLogger: [73] 1801
+12-24 10:36:20.623  5352  6435 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:20.628  5352  6435 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:22.594     0     0 I binder  : undelivered transaction 655633, process died.
+12-24 10:36:24.569  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: hideBanner
+12-24 10:36:28.499  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: checkPermissions
+12-24 10:36:28.500  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, false)
+12-24 10:36:28.916  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recStart
+12-24 10:36:29.375   536  1979 I ActivityManager: Background started FGS: Allowed [callingPackage: com.anuragstpl.earmark; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { act=com.anuragstpl.earmark.SHOW cmp=com.anuragstpl.earmark/com.anuragstpl.mobilekit.RecorderService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:37; callerTargetSdkVersion:37; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-24 10:36:34.994  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recBookmark
+12-24 10:36:36.099  5352  5415 I GmsDebugLogger: [73] 1801
+12-24 10:36:36.126  5352  5415 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:231112103100800]
+12-24 10:36:36.140  5352  5415 I GmsDebugLogger: [83] 1 [maps_core]
+12-24 10:36:36.142  5352  6581 W libc    : Access denied finding property "ro.hardware.chipname"
+12-24 10:36:37.224  5352  6587 I GmsDebugLogger: [73] 1801
+12-24 10:36:37.232  5352  6587 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:37.235  5352  6587 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:37.666  3368  6583 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 10:36:37.666  3368  6583 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 10:36:38.147  5352  5415 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-24 10:36:38.528   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@88f0218, appThread = android.app.IApplicationThread$Stub$Proxy@e176471, debugName = LauncherToDream }}
+12-24 10:36:38.528   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }}
+12-24 10:36:38.528   880   920 D RemoteTransitionHandler: Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }}
+12-24 10:36:38.528   880   920 V WindowManagerShell:  Delegate animation for #12 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }
+12-24 10:36:38.632   536   553 V WindowManager:     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6305e64 Task{b6080fb #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xa3c203 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{83eae87 Task{c1cb927 #9 type=standard A=10192:com.anuragstpl.earmark}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0x9dc1ca1 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{e67cbeb token=android.os.Binder@a6ed33a})/@0xb0f4d91 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-24 10:36:39.041   536   556 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{f27fe6 u0 com.anuragstpl.earmark/.MainActivity t9}
+12-24 10:36:40.161  5352  6604 I GmsDebugLogger: [73] 1801
+12-24 10:36:40.166  5352  6604 I GmsDebugLogger: [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-24 10:36:40.183  5352  6604 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:36:40.804  5306  6596 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 10:36:40.856  5306  6596 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 10:36:40.933  5352  5415 I GmsDebugLogger: [73] 1801
+12-24 10:36:40.935  5352  5415 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-24 10:36:40.939  5352  5415 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-24 10:36:41.201  5352  6604 I GmsDebugLogger: [73] 1801
+12-24 10:36:41.212  5352  6604 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:41.220  5352  6604 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:41.818  5352  5446 I GmsDebugLogger: [73] 1801
+12-24 10:36:41.820  5352  5446 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-24 10:36:51.291  5352  6829 I GmsDebugLogger: [73] 1801
+12-24 10:36:51.313  5352  6829 I GmsDebugLogger: [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-24 10:36:51.336  5352  6829 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-24 10:36:58.382   536   611 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+12-24 10:36:58.383   880   920 V WindowManagerShell: Transition requested: android.os.BinderProxy@aaa4484 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=162433 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d77946d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{47198a2 com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:58.394   880   920 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity}
+12-24 10:36:58.537   536   553 V WindowManager: Sent Transition #14 createdAt=12-24 10:36:58.362 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.anuragstpl.earmark/.MainActivity } baseActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} topActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} origActivity=null realActivity=ComponentInfo{com.anuragstpl.earmark/com.anuragstpl.earmark.MainActivity} numActivities=1 lastActiveTime=162433 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{83eae87 Task{c1cb927 #9 type=standard A=10192:com.anuragstpl.earmark}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 102 - 0, 0) topActivityInfo=ActivityInfo{f47a1b4 com.anuragstpl.earmark.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 10:36:58.537   536   553 V WindowManager:     info={id=14 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{83eae87 Task{c1cb927 #9 type=standard A=10192:com.anuragstpl.earmark}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x9dc1ca1 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{6305e64 Task{b6080fb #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xa3c203 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+12-24 10:36:58.568   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@88f0218, appThread = android.app.IApplicationThread$Stub$Proxy@e176471, debugName = LauncherToDream }}
+12-24 10:36:58.571   880   920 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f66256, appThread = android.app.IApplicationThread$Stub$Proxy@f6242d7, debugName = QuickstepLaunchHome }}
+12-24 10:36:59.093   536   553 W ziparchive: Unable to open '/data/app/~~BY1HSRpgH9s9UhpCHFuNZg==/com.anuragstpl.earmark-ZrWC43pkXpgVIt6guMrK0A==/base.dm': No such file or directory
+12-24 10:36:59.311   536   611 I ImeTracker: com.anuragstpl.earmark:80afe851: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 10:36:59.312   536   611 I ImeTracker: com.anuragstpl.earmark:80afe851: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 10:36:59.336  1635  1635 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.anuragstpl.earmark fieldId=0 fieldName=null extras=null}, false)
+12-24 10:37:02.610  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recBookmark
+12-24 10:37:05.906  6184  6184 V Tauri/Plugin: Tauri plugin: pluginId: mobilekit, command: recStop
