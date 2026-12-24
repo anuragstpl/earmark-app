@@ -258,6 +258,7 @@ function onLevel(e: LevelEvent): void {
   rec.db = e.db;
   rec.skipping = e.skipping;
   renderMeter();
+  renderSub();
   drawLive();
 }
 
