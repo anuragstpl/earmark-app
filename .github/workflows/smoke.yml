@@ -6,6 +6,10 @@ name: Emulator smoke test
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: "Script in scripts/smoke to run (smoke or store); results go to a branch of that name"
+        default: smoke
 
 permissions:
   contents: write
@@ -53,11 +57,11 @@ jobs:
           cores: 3
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim
-          script: bash scripts/smoke/smoke.sh app-x86_64.apk smoke-out
+          script: bash scripts/smoke/${{ inputs.script || 'smoke' }}.sh app-x86_64.apk smoke-out
       - name: Publish results to the smoke branch
         if: always()
         run: |
           mkdir /tmp/r && cp -r smoke-out/. /tmp/r/ 2>/dev/null || true
           cd /tmp/r && rm -f ui.xml
           git init -q -b smoke && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
-          git add -A && git commit -qm "Smoke test ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" smoke
+          git add -A && git commit -qm "${{ inputs.script || 'smoke' }} ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:${{ inputs.script || 'smoke' }}
