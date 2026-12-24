@@ -18,13 +18,13 @@ VIEWDIR=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).dir" | tr -d '"')
 REAL=$(python3 "$HERE/cdp.py" "JSON.parse(__em.view()).recordings[0].file" | tr -d '"')
 echo "recordings in $VIEWDIR, real file $REAL"
 python3 "$HERE/store_library.py" "$HERE/emlib" > "$OUT/store-library.txt"
-for f in "$HERE"/emlib/*; do
-  n=$(basename "$f")
-  adb exec-in run-as "$PKG" sh -c "cat > '$VIEWDIR/$n.tmp' && mv '$VIEWDIR/$n.tmp' '$VIEWDIR/$n'" < "$f"
-done
 while read -r id cat; do
   adb shell run-as "$PKG" cp "$VIEWDIR/$REAL" "$VIEWDIR/$id.m4a"
 done < "$OUT/store-library.txt"
+for f in "$HERE"/emlib/*.wave "$HERE"/emlib/*.done.json; do
+  n=$(basename "$f")
+  adb push "$f" "/data/local/tmp/$n" >/dev/null && adb shell run-as "$PKG" cp "/data/local/tmp/$n" "$VIEWDIR/$n"
+done
 CATS=$(awk '{printf "[\"%s\",\"%s\"],", $1, ($2=="-"?"":$2)}' "$OUT/store-library.txt")
 js "(async()=>{$W await __em.reload(); const v=JSON.parse(__em.view()); for(const [id,cat] of [$CATS]){const r=v.recordings.find(x=>x.id===id); if(r) await __em.rename(id, r.name, cat);} await w(500); return JSON.stringify(JSON.parse(__em.view()).recordings.map(r=>[r.name,r.category,r.durationMs,r.bookmarks.length]))})()"
 js "(async()=>{$W __em.openLibrary(); await w(800); const v=JSON.parse(__em.view()); const i=v.recordings.findIndex(r=>r.name==='Biology lecture'); const o=await __em.open(i); await w(1500); await __em.seek(52000); return o})()"
