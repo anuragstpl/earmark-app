@@ -1,0 +1,1 @@
+PASS (js exceptions: 4)

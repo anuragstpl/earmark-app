@@ -1,0 +1,20 @@
+"{\"banner\":\"68px\",\"top\":\"62px\"}"
+EXCEPTION no answer within 200 s
+"{\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0}"
+"{\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0}"
+"{\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0} | {\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0}"
+"null"
+EXCEPTION {"type": "object", "objectId": "{\"injectedScriptId\":8,\"id\":2}", "subtype": "error", "className": "TypeError", "description": "TypeError: null is not an object (evaluating 'document.getElementById('sv-name').value='Biology lecture'')"}
+EXCEPTION {"type": "object", "objectId": "{\"injectedScriptId\":9,\"id\":2}", "subtype": "error", "className": "TypeError", "description": "TypeError: undefined is not an object (evaluating 'e.id')"}
+"{\"paused\":true,\"t\":0,\"duration\":null,\"ready\":0,\"error\":null}"
+"{\"t\":0,\"ready\":0}"
+"next bookmark at 0, back to 0"
+"{}"
+"{\"paused\":true,\"t\":0,\"duration\":null,\"ready\":0,\"error\":null}"
+"{\"state\":\"idle\",\"id\":\"\",\"name\":\"\"} | {\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0} | {\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0}"
+"null"
+"{\"state\":\"idle\",\"id\":\"\",\"name\":\"\"} | {\"state\":\"idle\",\"ms\":0,\"bytes\":0,\"level\":0,\"skipping\":false,\"marks\":0,\"levels\":0}"
+"[]"
+EXCEPTION {"type": "object", "objectId": "{\"injectedScriptId\":3,\"id\":2}", "subtype": "error", "className": "TypeError", "description": "TypeError: undefined is not an object (evaluating 'e.id')"}
+""
+""
