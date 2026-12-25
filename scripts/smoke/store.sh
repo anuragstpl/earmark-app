@@ -4,8 +4,8 @@
 # and settings. The longer recordings in the list are sample entries (store_library.py) whose
 # audio is a copy of the one recorded here.
 PKG=com.anuragstpl.earmark
-source "$(dirname "$0")/head.sh"
-source "$(dirname "$0")/store-head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
+source "$(dirname "$0")/${STORE_HEAD:-store-head.sh}"
 store_setup
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
 js "(async()=>{$W const r=await __em.record({voice:true, skip:false, quality:'high'}); await w(26000); await __em.mark(); await w(25000); return r + ' | ' + __em.rec()})()"

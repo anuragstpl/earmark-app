@@ -4,7 +4,7 @@
 # and seeks, saves a trimmed copy, records with Skip silence, and rescues a recording cut
 # short by force-stopping the app.
 PKG=com.anuragstpl.earmark
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-ready
 connect
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'

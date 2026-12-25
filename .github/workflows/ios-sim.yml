@@ -2,12 +2,16 @@ name: iOS simulator test
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: "smoke = walk through the screens; store = App Store screenshots (6.9-inch, no banner)"
+        default: smoke
 
 permissions:
   contents: write
 
 concurrency:
-  group: ios-sim-${{ github.ref }}
+  group: ios-sim-${{ github.ref }}-${{ inputs.script }}
   cancel-in-progress: true
 
 jobs:
@@ -46,10 +50,23 @@ jobs:
       - name: Install, launch and check on the simulator
         run: bash scripts/ios-sim-test.sh ios-sim-out
 
+      - name: Walk through the app's screens on the simulator
+        if: always() && hashFiles('scripts/smoke/ios-head.sh') != ''
+        timeout-minutes: 30
+        run: |
+          APP=$(find src-tauri/gen/apple/build -maxdepth 4 -type d -name "*.app" | head -1)
+          if [ "${{ inputs.script }}" = "store" ]; then
+            S=scripts/smoke/ios-store.sh; [ -f "$S" ] || S=scripts/smoke/store.sh
+            SMOKE_HEAD=ios-head.sh STORE_HEAD=ios-store-head.sh bash "$S" "$APP" ios-sim-out/store
+          else
+            S=scripts/smoke/ios-smoke.sh; [ -f "$S" ] || S=scripts/smoke/smoke.sh
+            SMOKE_HEAD=ios-head.sh bash "$S" "$APP" ios-sim-out/walk
+          fi
+
       - name: Publish results to the ios-sim branch
         if: always()
         run: |
           mkdir /tmp/r && cp -r ios-sim-out/. /tmp/r/ 2>/dev/null || true
-          cd /tmp/r && rm -f .start
-          git init -q -b ios-sim && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
-          git add -A && git commit -qm "ios-sim ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ios-sim
+          cd /tmp/r && rm -f .start walk/.start store/.start
+          B=${{ inputs.script == 'store' && 'ios-store' || 'ios-sim' }}; git init -q -b $B && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add -A && git commit -qm "$B ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:$B

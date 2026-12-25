@@ -13,19 +13,16 @@ if [ -z "$APP" ]; then echo "FAIL: no simulator .app found under src-tauri/gen/a
 EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$APP/Info.plist")
 echo "app: $APP  bundle: $BUNDLE  executable: $EXE"
 
-# An available iPhone simulator (newest runtime first)
+# The largest available iPhone simulator (newest runtime first); the walkthrough uses the same one
 UDID=$(xcrun simctl list devices available -j | python3 -c "
 import json,sys
 d=json.load(sys.stdin)['devices']
 rts=sorted([r for r in d if 'iOS' in r], reverse=True)
-for r in rts:
-    for dev in d[r]:
-        if dev['name'].startswith('iPhone') and 'Pro' in dev['name']:
-            print(dev['udid']); sys.exit()
-for r in rts:
-    for dev in d[r]:
-        if dev['name'].startswith('iPhone'):
-            print(dev['udid']); sys.exit()")
+for want in ('Pro Max','Plus','Pro',''):
+    for r in rts:
+        for dev in d[r]:
+            if dev['name'].startswith('iPhone') and want in dev['name']:
+                print(dev['udid']); sys.exit()")
 if [ -z "$UDID" ]; then echo "FAIL: no iPhone simulator available"; exit 1; fi
 echo "simulator: $UDID"
 xcrun simctl boot "$UDID" 2>/dev/null || true
