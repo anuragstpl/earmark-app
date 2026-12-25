@@ -1,0 +1,7 @@
+    NotificationRecord(0x0f375847: pkg=com.anuragstpl.earmark user=UserHandle{0} id=4101 tag=null importance=2 key=0|com.anuragstpl.earmark|4101|null|10192: Notification(channel=recording shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x6a color=0xffff4d3d category=service groupKey=silent actions=3 vis=PRIVATE))
+      uid=10192 userId=0
+      opPkg=com.anuragstpl.earmark
+      icon=Icon(typ=RESOURCE pkg=com.anuragstpl.earmark id=0x7f0700b0)
+      flags=0x6a
+      originalFlags=0x4a
+      pri=0

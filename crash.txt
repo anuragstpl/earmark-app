@@ -1,0 +1,36 @@
+--------- beginning of crash
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: PID: 6303
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1161)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:665)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1120)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:888)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:294)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1158)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2925)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$09cnCCQeC7txVafv5NeCrjYkmcY(Unknown Source:0)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(Unknown Source:6)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: Error reporting crash
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5211)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:43)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at android.app.ActivityManager.getService(ActivityManager.java:5202)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:160)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-25 02:15:29.528  6303  6320 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
