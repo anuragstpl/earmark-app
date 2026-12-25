@@ -26,7 +26,13 @@ for want in ('Pro Max','Plus','Pro',''):
                 print(dev['udid']); sys.exit()")
 if [ -z "$UDID" ]; then echo "FAIL: no iPhone simulator available"; exit 1; fi
 echo "simulator: $UDID ($(xcrun simctl list devices | grep "$UDID" | sed 's/ (.*//' | xargs))"
-running() { xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -q "UIKitApplication:$BUNDLE"; }
+# Is the app running? Two independent checks. The launchctl list is read whole before matching: with
+# pipefail, "launchctl list | grep -q" reports failure whenever grep stops reading early (SIGPIPE, status 141).
+running() {
+  local jobs; jobs=$(xcrun simctl spawn "$UDID" launchctl list 2>/dev/null)
+  [[ "$jobs" == *"UIKitApplication:$BUNDLE"* ]] && return 0
+  pgrep -f "$UDID/.*/$EXE.app/$EXE" > /dev/null 2>&1    # simulator apps are ordinary Mac processes
+}
 
 xcrun simctl boot "$UDID" 2>/dev/null || true
 xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1    # waits; a new iOS simulator's first start takes minutes
@@ -66,7 +72,7 @@ xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
 if [ "$RUNNING" = 1 ] && [ -z "$CRASH" ]; then
   echo "PASS: $BUNDLE launched and kept running"; echo PASS > "$OUT/result.txt"; exit 0
 fi
-echo "FAIL: up=$UP running=$RUNNING crash=${CRASH:-none}"
 [ -n "$CRASH" ] && grep -m3 -E '"exception"|"type"|"signal"|Termination' "$CRASH" | cut -c1-200
-tail -n 5 "$OUT/app-log.txt" | cut -c1-200
+# the verdict is the last line, so the release script's summary shows it
+echo "FAIL: started=$([ $UP = 1 ] && echo yes || echo no) still-running-30s-later=$([ $RUNNING = 1 ] && echo yes || echo no) crash-report=${CRASH:+yes}${CRASH:-none} (app log: $OUT/app-log.txt)"
 echo FAIL > "$OUT/result.txt"; exit 1

@@ -44,7 +44,7 @@ finish() {
     2>/dev/null | tail -600 > "$OUT/app-log.txt" || true
   CRASH=$(find "$HOME/Library/Logs/DiagnosticReports" -name "$EXE*" -newer "$OUT/.start" 2>/dev/null | head -1)
   RUNNING=0
-  xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -q "UIKitApplication:$BUNDLE" && RUNNING=1
+  xcrun simctl spawn "$UDID" launchctl list 2>/dev/null | grep -F "UIKitApplication:$BUNDLE" > /dev/null && RUNNING=1
   if [ -n "$CRASH" ]; then cp "$CRASH" "$OUT/crash.ips"; fi
   EXC=$(grep -c "^EXCEPTION" "$OUT/js.log" 2>/dev/null || true)
   if [ -z "$CRASH" ] && [ "$RUNNING" = 1 ]; then echo "PASS (js exceptions: ${EXC:-0})" > "$OUT/result.txt"
