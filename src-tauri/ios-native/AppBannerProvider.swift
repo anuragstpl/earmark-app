@@ -1,3 +1,4 @@
+import AppTrackingTransparency
 import GoogleMobileAds
 import UIKit
 
@@ -17,8 +18,18 @@ public class AppBannerProvider: NSObject {
       let unitId = options["adUnitId"] as? String
     else { return 0 }
     if !started {
-      MobileAds.shared.start(completionHandler: nil)
       started = true
+      // Apple's tracking prompt comes first, then the ads SDK starts. Ads work either way;
+      // without permission they are simply not personalised.
+      if #available(iOS 14, *), ATTrackingManager.trackingAuthorizationStatus == .notDetermined {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+          ATTrackingManager.requestTrackingAuthorization { _ in
+            DispatchQueue.main.async { MobileAds.shared.start(completionHandler: nil) }
+          }
+        }
+      } else {
+        MobileAds.shared.start(completionHandler: nil)
+      }
     }
     if banner == nil {
       let width = host.frame.inset(by: host.safeAreaInsets).width

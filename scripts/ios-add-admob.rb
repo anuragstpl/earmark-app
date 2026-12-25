@@ -28,5 +28,24 @@ target['dependencies'] ||= []
 dep = { 'package' => 'GoogleMobileAds' }
 target['dependencies'] << dep unless target['dependencies'].include?(dep)
 
+
+# App Store release settings (added by ios_prep.py)
+target['settings'] ||= {}
+target['settings']['base'] ||= {}
+target['settings']['base']['TARGETED_DEVICE_FAMILY'] = '1'
+target['settings']['base']['DEVELOPMENT_TEAM'] = 'TWNT2B8W54'
+target['info'] ||= {}
+target['info']['properties'] ||= {}
+target['info']['properties']['ITSAppUsesNonExemptEncryption'] = false
+unless File.exist?(File.join(__dir__, '..', 'src-tauri', 'ios-any-orientation'))
+  target['info']['properties']['UISupportedInterfaceOrientations'] = ['UIInterfaceOrientationPortrait']
+end
+ent = File.join(__dir__, '..', 'src-tauri', 'ios-entitlements.json')
+if File.exist?(ent)
+  require 'json'
+  target['entitlements'] ||= {}
+  target['entitlements']['properties'] = (target['entitlements']['properties'] || {}).merge(JSON.parse(File.read(ent)))
+end
+
 File.write(path, spec.to_yaml)
 puts "GoogleMobileAds and ios-native added to #{name}"

@@ -1,0 +1,55 @@
+name: iOS simulator test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-sim-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  simulator:
+    name: Run on an iPhone simulator
+    runs-on: macos-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri -> target
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: brew install xcodegen
+      - run: npm ci
+
+      - name: Generate the Xcode project (with Google's ads SDK)
+        run: |
+          npm run tauri ios init -- --ci
+          ruby scripts/ios-add-admob.rb
+          cd src-tauri/gen/apple && xcodegen generate
+
+      - name: Build (simulator)
+        run: npm run tauri ios build -- --debug --target aarch64-sim --ci
+
+      - name: Install, launch and check on the simulator
+        run: bash scripts/ios-sim-test.sh ios-sim-out
+
+      - name: Publish results to the ios-sim branch
+        if: always()
+        run: |
+          mkdir /tmp/r && cp -r ios-sim-out/. /tmp/r/ 2>/dev/null || true
+          cd /tmp/r && rm -f .start
+          git init -q -b ios-sim && git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add -A && git commit -qm "ios-sim ${GITHUB_SHA::7}" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:ios-sim
